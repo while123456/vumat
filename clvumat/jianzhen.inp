@@ -1,0 +1,13 @@
+*HEADING
+**SI: N,m,kg,s
+**File E:\graduation model\IDAjianzhenwukongcollapse\AbaqusInpFiles\Explicit Elastoplasticity\jianzhen.inp saved by YJK Writer.
+*Preprint, echo=NO, model=NO, history=NO, contact=NO
+*Include,inp=jianzhen_nodes.inp
+*Include,inp=jianzhen_Elements.inp
+*Include,inp=jianzhen_Sections.inp
+*Include,inp=jianzhen_Material.inp
+*Include,inp=jianzhen_Boundary+Constraint.inp
+*Include,inp=jianzhen_SequentialConstructionGroups.inp
+*Include,inp=jianzhen_Rebar.inp
+*Include,inp=jianzhen_postprocess.inp
+*Include,inp=jianzhen_Loads+OutPut.inp
